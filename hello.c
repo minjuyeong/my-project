@@ -1,2 +1,7 @@
-hello KCCI
-hello Intel
+#include<stdio.h>
+
+int main()
+{
+	print("Hello GIT")
+	return 0
+}

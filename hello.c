@@ -2,6 +2,8 @@
 
 int main()
 {
-	print("Hello GIT")
+	print("Hello GIT\n")
+	print("Hello Intel\n")
+
 	return 0
 }
